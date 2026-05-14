@@ -1,0 +1,16 @@
+/vendor/
+node_modules/
+.env
+.env.*
+composer.phar
+*.log
+.DS_Store
+Thumbs.db
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+bootstrap/cache/*.php
+public/hot
+public/storage
+.phpunit.result.cache

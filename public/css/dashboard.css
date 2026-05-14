@@ -1,0 +1,15 @@
+/* Dashboard Styles */
+body { font-family: Inter, sans-serif; background: #f1f5f9; margin: 0; padding: 1.5rem; }
+.card { background: white; padding: 1.5rem; border-radius: 0.75rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 1rem; }
+.kpi-label { font-size: 0.875rem; color: #6b7280; margin-bottom: 0.5rem; }
+.kpi-value { font-size: 1.875rem; font-weight: 700; color: #111827; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.grid-1 { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
+
+@media (max-width: 1024px) {
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+    .grid-4, .grid-2 { grid-template-columns: 1fr; }
+}
