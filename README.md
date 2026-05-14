@@ -1,9 +1,26 @@
-# JAY ERP
+<div align="center">
+  <img src="https://raw.githubusercontent.com/jayaswinjay-web/shared-assets/main/screenshots/jay-erp-demo.svg" width="100%" alt="JAY ERP Screenshot">
+</div>
 
-![License](https://img.shields.io/github/license/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)
-![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)
-![CI](https://github.com/jayaswinjay-web/jay-erp/actions/workflows/ci.yml/badge.svg)
-![GitHub Repo](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)
+<br>
+
+<div align="center">
+
+[![License](https://img.shields.io/github/license/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)](https://github.com/jayaswinjay-web/jay-erp/commits)
+[![CI](https://github.com/jayaswinjay-web/jay-erp/actions/workflows/ci.yml/badge.svg)](https://github.com/jayaswinjay-web/jay-erp/actions)
+[![Repo Size](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)](https://github.com/jayaswinjay-web/jay-erp)
+[![Stars](https://img.shields.io/github/stars/jayaswinjay-web/jay-erp?style=social)](https://github.com/jayaswinjay-web/jay-erp)
+
+---
+
+### ⭐ Support This Project — [Star on GitHub](https://github.com/jayaswinjay-web/jay-erp) ⭐
+
+---
+
+</div>
+
+# JAY ERP
 
 Production-grade, modular, white-label ERP system built on Laravel for small to medium businesses.
 
@@ -88,3 +105,12 @@ php artisan test
 ## Deployment
 Refer to [DEPLOYMENT.md](./DEPLOYMENT.md) for cPanel deployment instructions.
 Refer to [CLIENT_CUSTOMIZATION.md](./CLIENT_CUSTOMIZATION.md) for white-label customization.
+
+## Show Your Support
+
+- ⭐ **Star this repo** — helps others discover it
+- 🐛 **Report issues** — I respond within 24 hours
+- 📬 **Share feedback** — contact@jaytechsoln.in
+- ☕ **Buy me a coffee** — [Sponsor](https://github.com/sponsors/jayaswinjay-web)
+
+Made with ❤️ by [Aswin Jay](https://github.com/Aswinajay) — part of [JAY TECH SOLUTIONS](https://jaytechsoln.in)
