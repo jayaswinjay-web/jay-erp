@@ -1,5 +1,10 @@
 # JAY ERP
 
+![License](https://img.shields.io/github/license/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)
+![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)
+![CI](https://github.com/jayaswinjay-web/jay-erp/actions/workflows/ci.yml/badge.svg)
+![GitHub Repo](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-erp?style=flat&color=1a8a7a)
+
 Production-grade, modular, white-label ERP system built on Laravel for small to medium businesses.
 
 ## Tech Stack
